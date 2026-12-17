@@ -1,0 +1,614 @@
+@import url(https://db.onlinewebfonts.com/c/551bb9882a00ffae4e5ebf66fa46326e?family=Ortica+Light);
+@font-face {
+    font-family: "Ortica Light";
+    src: url("https://db.onlinewebfonts.com/t/551bb9882a00ffae4e5ebf66fa46326e.eot");
+    src: url("https://db.onlinewebfonts.com/t/551bb9882a00ffae4e5ebf66fa46326e.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/551bb9882a00ffae4e5ebf66fa46326e.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/551bb9882a00ffae4e5ebf66fa46326e.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/551bb9882a00ffae4e5ebf66fa46326e.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/551bb9882a00ffae4e5ebf66fa46326e.svg#Ortica Light")format("svg");  
+}
+html {
+scroll-behavior: smooth
+}
+:root {
+    --footer-height: 0px; /* Высота футера */
+}
+body {
+    margin: 0;
+    padding: 0;
+
+}
+#gallery {
+    display: grid !important;
+    place-content: center !important; /* Центрирует и по вертикали, и по горизонтали */
+    min-height: 600px;
+    width: 100% !important;
+    cursor: default !important;
+    margin-top: 8%;
+    padding-bottom: 5%;
+}
+
+#gallery a:first-child {
+    display: block !important;
+    width: auto !important;   /* Убирает растягивание */
+    height: auto !important;  /* Убирает растягивание */
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 0 !important;
+    /* Убираем любые эффекты при наведении, которые могли быть у ссылок */
+    text-decoration: none !important;
+        animation: fadeInAppearance 0.8s ease-out forwards; 
+    backface-visibility: hidden;
+}
+
+.big_img {
+    display: block !important;
+    max-width: 90vw; /* Ограничение по ширине экрана */
+    height: auto !important;
+    cursor: pointer !important;
+
+
+    transition: filter 0.5s ease;
+}
+.big_img:hover {
+    filter: brightness(40%) !important;
+    transition: filter 0.5s ease; /* Плавный переход яркости */
+}
+
+#gallery a:has(.small_img) {
+    display: none !important;
+}
+#gallery a:hover .gallery-btn{
+    display: block !important;
+    transition: opacity 0.3s ease;
+}
+
+
+.ul_nav_left li, .ul_nav_right li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.left_b{
+    justify-self: start;
+}
+.center_b{
+    justify-self: center;
+}
+.right_b{
+    justify-self: end;
+    display: flex;
+    padding: 10px   20px;
+}
+
+
+.link_nav {
+    text-decoration: none;
+    color: black;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.2rem;
+    transition: color 0.3s ease ,background-color 0.3s ease;
+    border-radius: 15px;
+}
+
+.nav_btn{   
+    justify-content: flex-end;
+    border: none;
+    padding: 5px 10px;
+    margin: 5px;
+    font-size: 1rem;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+     transition: color 0.3s ease ,background-color 0.3s ease;
+     border-radius: 15px;
+}
+::selection {
+    background: transparent;
+}
+
+  .logo_nav {
+        width: 1vh;
+        height: auto ;   
+        max-width: 100% !important;
+    }
+    .navbar a {
+        padding: 10px 15px;
+    }
+ .ul_nav_left a:hover, .ul_nav_right a:hover ,.nav_btn:hover {
+    background-color: #ca151d;  
+    border-radius: 15px;
+    color: white;
+    transition: color 0.3s ease ,background-color 0.3s ease;
+ }
+ .ul_nav_right a:hover {
+    background-color: #ca151d;  
+    border-radius: 15px;
+    color: white;
+    transition: color 0.3s ease ,background-color 0.3s ease;
+ }
+.navbar{
+    position: sticky;
+    top: 0;
+    list-style: none;
+    border-radius: 0 0 25px 25px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    margin: 0 auto;
+    height: auto;
+    background-color: #ededed;
+    z-index: 1000   ;
+    width: 90%;
+    box-sizing: border-box;
+
+}
+.nav_btn.header__btn__active{
+    background-color: #ca151d;  
+    border-radius: 15px;
+    color: white;
+    transition: color 0.3s ease ,background-color 0.3s ease;
+}
+.mini1{
+    display: none;
+}
+.lang-trigger {
+  display: none; /* Прячем кнопку меню */
+}
+.mainwork {
+    display: flex;
+    padding-top: 7%;
+    padding-left: 5%;
+    width: 90%;
+    justify-content: center; /* центр по горизонтали */
+   
+}
+.project_title h1{
+    margin-top: 0;
+    font-size: 5rem;
+    line-height: 1;
+    font-family: 'Ortica Light', serif;
+    font-weight: 400;
+    animation: slideUp 1s ease-out forwards;
+    opacity: 0;
+}
+.project_title .mini {
+    font-size: 3rem !important;
+    color: rgb(81, 81, 81);
+    margin-top: -2%;
+}
+.project_title .mini1 {
+    font-size: 3rem !important;
+    color: rgb(81, 81, 81);
+    margin-top: -4%;
+}
+.project_description p{
+    font-size: 1.1rem;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    animation: slideUp 1s ease-out forwards;
+    opacity: 0;
+}
+.project_description {
+    width: 50%;
+   
+}
+.project_title {
+    width: 50%;
+}
+.lang-trigger   {
+    animation-name: none !important;
+}
+.row {
+  display: flex;
+  
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(0, 0, 0);
+  animation: slideUp 1s ease-out forwards;
+  opacity: 0;
+  font-size: 1.5rem;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+}
+.row2{
+  display: flex;
+  
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(0, 0, 0);
+  animation: slideUp 1s ease-out forwards;
+  opacity: 0;
+  font-size: 1.5rem;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+}
+.value {
+  align-self: start;
+}
+/* правая колонка */
+.label {
+  width: 50%;
+  flex-shrink: 0;
+  color: rgb(81, 81, 81);
+}
+
+/* текст снизу */
+.description {
+  margin-top: 30px;
+  line-height: 1.5;
+ white-space: pre-wrap;
+}
+
+.site_footer {
+    flex-shrink: 0;
+    background-color: #333333; /* Тот самый темно-серый цвет */
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    height: auto;
+    padding: 3% 2% 1% 2%;
+    bottom: 0;
+}
+.footer-top {
+    text-align: center;
+    
+}
+.footer-top h1 {
+    font-size: 3rem;
+    font-weight: 300;
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-between; /* Распределяет колонки по краям */
+  align-items: flex-end;         /* Прижимает текст к нижней линии */
+  text-align: center;            /* Центрирует текст внутри колонок */
+
+  font-size: 1.5rem;
+}
+.footer-column {
+  flex: 1; /* Дает всем колонкам равную ширину, чтобы центральная была точно посередине */
+}
+
+.footer-column.left {
+  text-align: left;
+}
+
+.footer-column.right {
+  text-align: right;
+}
+.footer-column.right a {
+  text-decoration: none;
+  color: #ffffff;
+}
+.footer-column.right a:hover {
+  color: #ca151d;
+}
+.footer-column.center {
+  text-align: center; /* Центрирует e-mail и телефон */
+}
+.tel{
+    display: none;
+}
+@keyframes fadeInAppearance {
+    0% {
+        opacity: 0;                /* Полностью прозрачная */
+        transform: translateY(20px) scale(0.95); /* Чуть ниже и меньше */
+        filter: brightness(150%);  /* Вспышка яркости при появлении */
+    }
+    100% {
+        opacity: 1;                /* Полностью видимая */
+        transform: translateY(0) scale(1);       /* В исходной позиции */
+        filter: brightness(100%);  /* Нормальная яркость */
+    }
+}
+@keyframes slideUp {
+  from {
+    transform: translateY(50px); /* Начинает ниже на 50px */
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0); /* Заканчивает на своем месте */
+    opacity: 1; /* Полностью видимый */
+  }
+}
+@media   (min-width: 1921px) {
+    .lang-wrapper {
+    display: none;
+  }
+    .logo_nav {
+        width: 10vh ;
+        height: auto ;
+    }
+    
+}
+@media  (min-width: 1635px) and (max-width: 1920px) {
+   .lang-wrapper {
+    display: none;
+  }
+     .logo_nav {
+        width: 10vh ;
+        height: auto ;
+    }
+}
+@media  (min-width: 1360px) and (max-width: 1635px) {
+
+ .nav_btn{
+    display: none;
+}
+        .lang-wrapper {
+    position: relative;
+    margin-top: 3%;
+    padding: 5px;
+  }
+
+  .lang-trigger {
+    display: block; /* Показываем кнопку-переключатель */
+    padding: 5px 15px;
+    background: #c00; /* Красный, как CAT на скриншоте */
+    font-family: 'Inter', sans-serif;
+    color: white;
+    border-radius: 20px;
+    border: none;
+  }
+
+  .lang-list {
+    display: none; /* Прячем основной список */
+    position: absolute;
+    top: 40px; /* Располагаем под кнопкой */
+    background: white;
+    flex-direction: column; /* Выстраиваем языки в столбик */
+    border-radius: 2px;
+    overflow: hidden;
+    
+  }
+  .lang-wrapper:hover .lang-list {
+    display: flex;
+  }
+
+  .lang-item {
+    padding: 10px ;
+    text-decoration: none;
+    color: #000000;
+    transition: color 0.3s ease ,background-color 0.3s ease;
+  }
+
+  .lang-item:hover {
+    background: #ca151d;
+    color: white;
+    transition: color 0.3s ease ,background-color 0.3s ease;
+  }
+       .logo_nav {
+        width: 10vh ;
+        height: auto ;
+    }
+    .navigation {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+      .logo_nav {
+        width: 10vh ;
+        height: auto ;
+    }
+    
+}
+@media   (max-width: 1360px) {
+    .navbar {
+        display: none !important;
+    }
+    .navigation {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .PC{
+    display: none;
+    }
+    .tel{
+    display: block;
+}
+    .mini{
+        display: none;
+    }
+    .mini1{
+        display: block;
+    }
+    .mainwork{
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+.project_description {
+    width: fit-content;
+    text-align: justify;
+}
+.project_title {
+    width: fit-content;
+   
+}
+}
+
+.hidden-trigger {
+    display: none;
+}
+.mobile-nav-bar {
+    display: none; /* Прячем на десктопе */
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    border-bottom: 1px solid #eee;
+    background-color: #ededed;
+}
+
+.burger-label {
+    border: 1px solid #000;
+    border-radius: 4px;
+    font-size: 1.5rem;
+    padding: 4px 10px;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* --- МОБИЛЬНОЕ МЕНЮ (image_a0b6e3.png) --- */
+.mobile-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #ffffff; /* Темно-серый фон */
+    z-index: 1000;
+    display: none; /* Скрыто, пока чекбокс не нажат */
+    flex-direction: column;
+}
+
+/* Логика открытия меню через CSS */
+#menu-toggle:checked ~ .mobile-menu-overlay {
+    display: flex;
+}
+
+.mobile-menu-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 25px;
+    align-items: center;
+}
+
+.side-logo {
+    color: white;
+    width: 10vh;
+    font-weight: bold;
+}
+
+.close-label {
+    color: rgb(87, 87, 87);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.mobile-links a, .dropdown-label {
+    padding: 22px 25px;
+    color: #4f5258 ;
+    text-decoration: none;
+    font-size: 2rem;
+    border-bottom: 1px solid #4f5258;
+    display: block;
+}
+
+/* --- ВЫПАДАЮЩИЙ СПИСОК CONTACT --- */
+.dropdown-content {
+    background-color: #ffffff; /* Белый фон как на референсе */
+    display: none;
+    flex-direction: column;
+    text-align: center;
+    padding: 0 0 2% 0;
+}
+.dropdown-content button {
+  font-family: 'inter', sans-serif;
+  font-size: 1.5rem;
+}
+/* Логика открытия подменю Contact */
+#contact-toggle:checked ~ .dropdown-content {
+    display: flex;
+}
+
+
+
+/* --- АДАПТИВНОСТЬ (Переключение блоков) --- */
+@media (max-width: 1360px) {
+    .navbar {
+        display: none;
+    }
+    .mobile-nav-bar {
+        display: flex;
+    }
+}
+
+@media (max-width: 992px) {
+
+.footer-bottom {
+  display: flex;
+  flex-direction: column; 
+  justify-content: center; /* Центрирование по вертикали */
+  align-items: center;    /* Центрирование по горизонтали */
+  text-align: center;
+}
+.footer-column.left {
+  text-align: center;
+}
+    * {
+    box-sizing: border-box;
+}
+.footer-column.right {
+  text-align: center;
+}
+}
+@media (max-width: 450px) {
+    #gallery {
+        min-height: 300px;
+    }
+    .project_description {
+       text-align: center;
+    }
+    }
+
+.project_title { min-width: 0; }
+@media (max-width: 600px) {
+  .project_title h1 { font-size: clamp(2rem, 9vw, 5rem); }
+  .row, .row2 { font-size: 1.1rem; gap: 12px; }
+}
+
+@font-face { font-family: 'Ortica Light'; src: url('../fonts/OrticaLinear-Light.otf') format('opentype'); font-weight: 400; }
+
+/* The collection symbol sits beside the project name, as in the reference. */
+.project_title {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: start;
+  gap: 32px;
+  padding-right: 64px;
+  box-sizing: border-box;
+}
+.project-title-copy { min-width: 0; }
+.project-icon {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  object-fit: contain;
+  justify-self: center;
+}
+@media (max-width: 1360px) {
+  .project_title { width: 100%; max-width: 850px; padding-right: 0; margin-bottom: 40px; }
+}
+@media (max-width: 600px) {
+  .project_title { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+  .project_title h1 { font-size: clamp(1.6rem, 7.5vw, 2.8rem); }
+  .project_title .mini, .project_title .mini1 { font-size: clamp(1.35rem, 6vw, 2.4rem) !important; }
+}
+
+/* Give the project symbols more space on both sides. */
+.project_title { gap: 64px; padding-right: 96px; }
+@media (max-width: 1360px) {
+  .project_title { gap: 48px; padding-right: 32px; }
+}
+@media (max-width: 600px) {
+  .project_title { gap: 24px; padding-right: 16px; }
+}
+
+/* Stack the symbol below the project name on narrow screens. */
+@media (max-width: 768px) {
+  .project_title { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-right: 0; }
+  .project-icon { width: 75%; max-width: 340px; justify-self: center; }
+}
+
+/* More separation around the symbol and before the description. */
+@media (min-width: 1361px) {
+  .project_title { gap: 88px; padding-right: 120px; }
+  .project_description { padding-left: 32px; box-sizing: border-box; }
+}
+@media (min-width: 769px) and (max-width: 1360px) {
+  .project_title { gap: 64px; padding-right: 48px; }
+}
+@media (max-width: 768px) {
+  .project_title { padding-left: 24px; padding-right: 24px; }
+}
